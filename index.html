@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dean Road Gang Minecraft Server</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Dean Road Gang</h1>
+      <p class="subtitle">Join our Minecraft community server</p>
+
+      <div class="ip-boxes">
+        <div class="ip-card">
+          <h2>Java Edition</h2>
+          <p class="ip">deanroadgang.minekeep.gg</p>
+          <button class="copy-btn" data-ip="deanroadgang.minekeep.gg">Copy IP</button>
+        </div>
+        <div class="ip-card">
+          <h2>Bedrock Edition</h2>
+          <p class="ip">deanroad gang.bedrock.minekeep.gg</p>
+          <button class="copy-btn" data-ip="deanroad gang.bedrock.minekeep.gg">Copy IP</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section about">
+      <h2>About the Server</h2>
+      <p>
+        Dean Road Gang is a community-focused Minecraft server where players can
+        chill, build, and have fun together. Whether you’re on Java or Bedrock,
+        you’re welcome here.
+      </p>
+    </section>
+
+    <section class="section form-section">
+      <h2>Sign-up / Feedback Form</h2>
+      <p>
+        Fill in this form to give feedback, sign up for events, or let us know
+        how your experience has been.
+      </p>
+
+      <div class="form-wrapper">
+        <iframe
+          width="640px"
+          height="480px"
+          src="https://forms.office.com/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAO__SfDqIhUQUcxTlgxSFdSTFM4ODVFU0taOTU0NFdPVC4u&embed=true"
+          frameborder="0"
+          marginwidth="0"
+          marginheight="0"
+          style="border: none; max-width:100%; max-height:100vh"
+          allowfullscreen
+          webkitallowfullscreen
+          mozallowfullscreen
+          msallowfullscreen>
+        </iframe>
+      </div>
+    </section>
+
+    <section class="section info">
+      <h2>How to Join</h2>
+      <ul>
+        <li><strong>Java:</strong> Add a new server with the IP <code>deanroadgang.minekeep.gg</code>.</li>
+        <li><strong>Bedrock:</strong> Add an external server with the IP <code>deanroad gang.bedrock.minekeep.gg</code>.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Dean Road Gang &copy; <span id="year"></span></p>
+  </footer>
+
+  <script>
+    // Copy IP buttons
+    document.querySelectorAll('.copy-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const ip = btn.getAttribute('data-ip');
+        navigator.clipboard.writeText(ip).then(() => {
+          btn.textContent = 'Copied!';
+          setTimeout(() => (btn.textContent = 'Copy IP'), 1500);
+        });
+      });
+    });
+
+    // Year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
